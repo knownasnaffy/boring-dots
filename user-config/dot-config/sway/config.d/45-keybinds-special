@@ -12,4 +12,6 @@ bindsym XF86MonBrightnessDown exec --no-startup-id sh -c "brightnessctl set 10%-
 # reload the configuration file
 bindsym $mod+Shift+c reload
 
+bindsym $mod+c exec --no-startup-id hyprpicker -a
+
 # vi:ft=swayconfig
