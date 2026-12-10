@@ -33,7 +33,7 @@ YELLOW="$(tput setaf 3)"
 RED="$(tput setaf 1)"
 RESET="$(tput sgr0)"
 
-gum log --time --structured --level info "Detecting Linux distribution..."
+echo "Detecting Linux distribution..."
 
 install_deps() {
     if command -v dnf >/dev/null; then
