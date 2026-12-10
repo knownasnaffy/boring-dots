@@ -374,7 +374,7 @@ end)
 
 
 now_if_args(function()
-  add({ 'https://github.com/MunifTanjim/nui.nvim', '/home/barinr/code/vibe/himalaya.nvim' })
+  add({ 'https://github.com/MunifTanjim/nui.nvim', {src = '/home/barinr/code/vibe/himalaya.nvim', version = 'main'} })
 
   require('himalaya').setup({
     icons_enabled = false, -- set to true to use nerd font icons
