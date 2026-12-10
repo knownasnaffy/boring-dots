@@ -246,6 +246,24 @@ makecpp() {
     "$exe" "${@:2}"
 }
 
+bmail() {
+  local f
+  f=$(mktemp /tmp/bmail.XXXXXX) || return 1
+
+  mml compose --from mail@barinderpreet.com --from-name "Barinderpreet Singh" > "$f" || {
+    rm -f "$f"; return 1
+  }
+
+  [[ -s $f ]] || { rm -f "$f"; echo "empty message, aborted" >&2; return 1 }
+
+  if himalaya message send --account business < "$f"; then
+    rm -f "$f"
+  else
+    echo "send failed, draft kept at $f" >&2
+    return 1
+  fi
+}
+
 
 
 # Don't save commands starting with a space in history
