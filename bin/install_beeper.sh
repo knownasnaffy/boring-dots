@@ -42,7 +42,7 @@ install_deps() {
 
     elif command -v pacman >/dev/null; then
         echo "${CYAN}Installing prerequisites with Pacman...${RESET}"
-        sudo pacman -Syu --noconfirm nss libnotify libsecret fuse aria2 desktop-file-utils || true
+        sudo pacman -Sy --noconfirm nss libnotify libsecret fuse aria2 desktop-file-utils || true
 
     else
         echo "${YELLOW}WARNING: Unsupported distribution. Attempting installation anyway...${RESET}"
