@@ -154,7 +154,7 @@ export ANDROID_HOME="$HOME/Android/Sdk"
 path_directories=(
   "$HOME/.local/bin"
   # "$HOME/.cache/.bun/bin"
-  # "$HOME/.cargo/bin"
+  "$HOME/.cargo/bin"
   "$HOME/Flutter/bin"
   "$ANDROID_HOME/cmdline-tools/latest/bin"
   "$ANDROID_HOME/platform-tools"
