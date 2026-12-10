@@ -10,7 +10,7 @@ bar {
 
     focused_workspace  #6fbe80 #6fbe80 #4f4f4f
     active_workspace   #3C6EB4 #294172 #FFFFFF
-    inactive_workspace #5C5C5C #4C4C4C #888888
+    inactive_workspace #282828 #2C2C2C #888888
     urgent_workspace   #e08585 #e08585 #4f4f4f
     binding_mode       #b691d3 #A07CBC #FFFFFF
   }
