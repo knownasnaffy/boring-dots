@@ -134,7 +134,7 @@ now_if_args(function()
     'https://github.com/mason-org/mason-lspconfig.nvim',
     {
       src = 'https://github.com/Saghen/blink.cmp',
-      version = 'v1',
+      version = 'v1.10.1',
     },
   })
 
@@ -164,7 +164,7 @@ now_if_args(function()
   add({
     {
       src = 'https://github.com/Saghen/blink.cmp',
-      version = 'v1',
+      version = 'v1.10.1',
     },
   })
 
