@@ -1,6 +1,6 @@
 mode "app" {
         bindsym a exec --no-startup-id /usr/bin/antigravity; mode "default"
-        bindsym b exec --no-startup-id /usr/bin/beeper; mode "default"
+        bindsym b exec --no-startup-id /home/barinr/.local/opt/Beeper/Beeper.AppImage --no-sandbox; mode "default"
         bindsym d exec --no-startup-id rofi -show drun; mode "default"
         bindsym f exec --no-startup-id foot; mode "default"
         bindsym l exec --no-startup-id lutris; mode "default"
