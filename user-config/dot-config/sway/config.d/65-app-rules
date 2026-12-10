@@ -12,6 +12,7 @@ assign [app_id="antigravity"] workspace number 10
 
 for_window [app_id="swayimg"] opacity set 1
 for_window [app_id="mpv"] opacity set 1
+for_window [app_id="qutebrowser"] opacity set 0.98
 for_window [title="FirstTerminal"] opacity set 1
 
 for_window [title="NetManTUI"] floating enable
