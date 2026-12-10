@@ -67,6 +67,12 @@
       "keys": [
         "ctrl+shift"
       ]
+    },
+    "TOGGLE_THREAD_INFO": {
+      "keys": [
+        "alt+i"
+      ]
     }
-  }
+  },
+  "desktop_api_disabled": true
 }
