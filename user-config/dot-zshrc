@@ -185,6 +185,10 @@ for dir in "${path_directories[@]}"; do
   fi
 done
 
+if command -v fnm &>/dev/null; then
+  eval "$(fnm env --shell zsh)"
+fi
+
 # Compilation cache for completions
 zstyle ':completion::complete:*' use-cache on
 zstyle ':completion::complete:*' cache-path "${XDG_CACHE_HOME:-$HOME/.cache}/zsh/"
