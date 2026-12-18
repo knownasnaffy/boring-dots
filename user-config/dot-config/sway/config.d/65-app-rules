@@ -20,4 +20,8 @@ for_window [title="NetManTUI"] resize set 840 680
 for_window [title="NetManTUI"] move position center
 for_window [title="CalTUI"] floating enable
 
+for_window [app_id="^$"] floating enable
+for_window [app_id="^$"] resize set 400 300
+for_window [app_id="^$"] move position 1500 720
+
 # vi:ft=swayconfig
